@@ -1,4 +1,4 @@
-### Basic commands
+### Basic Commands
 
 Spaces separate arguments:
 ```
@@ -28,6 +28,12 @@ In the following examples, the return value of `cmd2` is the first argument of `
 >>> cmd1 (cmd2 arg1.1 arg1.2) arg2.1
 ```
 
+A backslash escapes the following character.
+In the following example, the command has three arguments: "(", "\", and "Hello world"
+```
+>>> cmd \( \\ Hello\ world
+```
+
 ### Comments
 
 Comments start with an octothorpe (#) and continue to the end of the line:
@@ -39,7 +45,7 @@ Comments start with an octothorpe (#) and continue to the end of the line:
 
 Set variables with the equals sign.
 Variables can be integers, floats, or strings.
-Should arguments without quotes still be considered strings?
+*Should arguments without quotes still be considered strings?*
 ```
 >>> i = 2
 >>> f = 2.5
@@ -51,7 +57,7 @@ Access variables with the dollar sign ($):
 >>> cmd $n $s
 ```
 
-### Return value
+### Return Values
 
 ```
 >>> rv = cmd arg1 arg2
