@@ -51,7 +51,8 @@ Set variables with the equals sign.
 >>> s = "abc"
 ```
 
-Access variables with the dollar sign ($):
+Access variables with the dollar sign ($).
+*Is there a way to do this without using the dollar sign?*
 ```
 >>> cmd $n $s
 ```
@@ -99,10 +100,11 @@ Return values are integers.
 ### First Pass
 
 Split into commands. Need to handle the following:
+
 1. Escaped characters (backslash preceding character)
-2. Line continuation (backslash preceding newlines)
-3. Semicolons split lines into commands
-4. Parenthesis delimit commands
+1. Line continuation (backslash preceding newlines)
+1. Semicolons split lines into commands
+1. Parenthesis delimit commands
 
 # TODO
 
