@@ -44,17 +44,45 @@ Comments start with an octothorpe (#) and continue to the end of the line:
 ### Variables
 
 Set variables with the equals sign.
-Variables can be integers, floats, or strings.
-*Should arguments without quotes still be considered strings?*
 ```
->>> i = 2
->>> f = 2.5
+>>> n = 2
 >>> s = "abc"
 ```
 
 Access variables with the dollar sign ($):
 ```
 >>> cmd $n $s
+```
+
+### Types
+
+Variables can have one of three different types: integer, float, or string.
+All types are cast to strings when passed to commands.
+
+Integers are numeric digits.
+*Should the negative sign be an operator instead of part of the literal (like C++)?*
+*Should support be added for multiple bases (hex, oct, bin)?
+```
+>>> i1 = 2
+>>> i2 = -35
+```
+
+Floating-point numbers are numeric digits with decimal points.
+*Should scientific notation be supported?*
+```
+>>> f1 = 2.34
+>>> f2 = 5.0
+>>> f3 = 1.2e3
+```
+
+Strings are delimited with double quotes or single quotes.
+*Should values without quotes still be considered strings?*
+```
+>>> s1 = "abc" # string with double quotes
+>>> s2 = 'abc' # string with single quotes
+>>> s3 = abc # string with no quotes
+>>> s4 = "" # empty string
+>>> s5 = "2" # string, not an integer
 ```
 
 ### Return Values
