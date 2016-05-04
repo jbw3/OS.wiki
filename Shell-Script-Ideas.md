@@ -1,3 +1,5 @@
+# Syntax Specification
+
 ### Basic Commands
 
 Spaces separate arguments:
@@ -87,6 +89,22 @@ Strings are delimited with double quotes or single quotes.
 
 ### Return Values
 
+Return values are integers.
 ```
 >>> rv = cmd arg1 arg2
 ```
+
+# Parsing
+
+### First Pass
+
+Split into commands. Need to handle the following:
+1. Escaped characters (backslash preceding character)
+2. Line continuation (backslash preceding newlines)
+3. Semicolons split lines into commands
+4. Parenthesis delimit commands
+
+# TODO
+
+* Define syntax for stdin, stdout, and stderr. *Should redirecting output to multiple destinations be supported?*
+* Define syntax for piping output of one command to input of another
