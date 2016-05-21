@@ -2,9 +2,21 @@
 
 ## Tutorials
 
-[The Little Book About OS Development](https://littleosbook.github.io)
+*The Little Book About OS Development* and *OSDev Bare Bones* are good places to start.
 
 [Bran's  Tutorial](http://www.osdever.net/bkerndev/Docs/title.htm)
+
+[The Little Book About OS Development](https://littleosbook.github.io)
+
+[MikeOS](http://mikeos.sourceforge.net)
+
+[OSDev Bare Bones](http://wiki.osdev.org/Bare_Bones)
+
+[Philip's Tutorial](http://os.phil-opp.com/multiboot-kernel.html) (using x86_64 and Rust)
+
+[Raspberry Pi Bare Metal Programming](http://www.valvers.com/open-software/raspberry-pi/step01-bare-metal-programming-in-cpt1/)
+
+[256-Color VGA Programming in C](http://www.brackeen.com/vga/index.html)
 
 ## Wikis
 
