@@ -23,4 +23,9 @@
 [OSDev](http://wiki.osdev.org/Main_Page)
 
 ## Specifications
+
 [Multiboot Specification](https://www.gnu.org/software/grub/manual/multiboot/multiboot.html#Specification)
+
+## Tools
+
+[NASM Assembler](http://www.nasm.us)
