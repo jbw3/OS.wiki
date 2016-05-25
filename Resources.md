@@ -28,6 +28,14 @@
 
 ## Tools
 
+### Compilers/Assemblers
+
 [GCC](https://gcc.gnu.org)
 
 [NASM Assembler](http://www.nasm.us)
+
+### Emulators
+
+[Bochs](http://bochs.sourceforge.net)
+
+[QEMU](http://wiki.qemu.org/Main_Page)
