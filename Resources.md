@@ -28,4 +28,6 @@
 
 ## Tools
 
+[GCC](https://gcc.gnu.org)
+
 [NASM Assembler](http://www.nasm.us)
