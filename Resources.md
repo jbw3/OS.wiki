@@ -6,6 +6,8 @@
 
 [Bran's  Tutorial](http://www.osdever.net/bkerndev/Docs/title.htm)
 
+[intermezzOS](https://intermezzos.github.io) (using x86_64 and Rust)
+
 [The Little Book About OS Development](https://littleosbook.github.io)
 
 [MikeOS](http://mikeos.sourceforge.net)
