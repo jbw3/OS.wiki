@@ -12,7 +12,9 @@
 
 [MikeOS](http://mikeos.sourceforge.net)
 
-[OSDev Bare Bones](http://wiki.osdev.org/Bare_Bones)
+[OSDev ARM Bare Bones](http://wiki.osdev.org/ARM_RaspberryPi_Tutorial_C) (using Raspberry Pi)
+
+[OSDev x86 Bare Bones](http://wiki.osdev.org/Bare_Bones)
 
 [Philip's Tutorial](http://os.phil-opp.com/multiboot-kernel.html) (using x86_64 and Rust)
 
