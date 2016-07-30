@@ -43,3 +43,7 @@
 [Bochs](http://bochs.sourceforge.net)
 
 [QEMU](http://wiki.qemu.org/Main_Page)
+
+### Other
+
+[Binutils](https://www.gnu.org/software/binutils/)
