@@ -47,3 +47,5 @@
 ### Other
 
 [Binutils](https://www.gnu.org/software/binutils/)
+
+For more details on GRUB, there is surprisingly good documentation in the info pages. Run `info grub` and use `[` and `]` to navigate back and forward a page at a time.
