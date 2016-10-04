@@ -26,6 +26,10 @@
 
 [OSDev](http://wiki.osdev.org/Main_Page)
 
+## Awesome Links!
+
+http://stackoverflow.com/questions/1471226/most-tricky-useful-commands-for-gdb-debugger
+
 ## Specifications
 
 [Multiboot Specification](https://www.gnu.org/software/grub/manual/multiboot/multiboot.html#Specification)
