@@ -6,6 +6,8 @@
 
 [Bran's  Tutorial](http://www.osdever.net/bkerndev/Docs/title.htm)
 
+[James Molloy's Tutorial](http://www.jamesmolloy.co.uk/tutorial_html/) (This is currently down. There are some [known bugs](http://wiki.osdev.org/James_Molloy's_Tutorial_Known_Bugs) with this tutorial)
+
 [intermezzOS](https://intermezzos.github.io) (using x86_64 and Rust)
 
 [The Little Book About OS Development](https://littleosbook.github.io)
