@@ -40,6 +40,11 @@ http://stackoverflow.com/questions/1471226/most-tricky-useful-commands-for-gdb-d
 
 [Embedded BIOS User's Manual](ftp://ftp.embeddedarm.com/old/saved-downloads-manuals/EBIOS-UM.PDF)
 
+PCI Firmware Specification v3.0 is where the magic is...but it's not freely available.
+See SeaBIOS for an open source BIOS that implements the standard (and you can reverse engineer what you
+need, I guess...:P)
+[Get SeaBIOS](https://www.seabios.org/Download)
+
 ## Tools
 
 ### Compilers/Assemblers
