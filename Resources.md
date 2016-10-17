@@ -43,7 +43,10 @@ http://stackoverflow.com/questions/1471226/most-tricky-useful-commands-for-gdb-d
 PCI Firmware Specification v3.0 is where the magic is...but it's not freely available.
 See SeaBIOS for an open source BIOS that implements the standard (and you can reverse engineer what you
 need, I guess...:P)
+
 [Get SeaBIOS](https://www.seabios.org/Download)
+
+CLS TODO: after ACPI(CA) is working, look at `seabios/src/fw/acpi.c` for where they actually construct the MCFG ACPI table (which gives info for PCIe)
 
 ## Tools
 
