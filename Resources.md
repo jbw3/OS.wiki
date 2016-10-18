@@ -34,6 +34,12 @@ http://stackoverflow.com/questions/1471226/most-tricky-useful-commands-for-gdb-d
 
 [Boot sector formats](http://bazaar.launchpad.net/~libburnia-team/libisofs/scdbackup/view/head:/doc/boot_sectors.txt). I was afraid I would lose this interesting yet obscure collection, so saving it here...
 
+### Memory Allocation Algorithms
+
+[dlmalloc](http://g.oswego.edu/dl/html/malloc.html)
+
+[jemalloc](http://jemalloc.net/)
+
 ## Specifications and Manuals
 
 [Multiboot Specification](https://www.gnu.org/software/grub/manual/multiboot/multiboot.html#Specification)
