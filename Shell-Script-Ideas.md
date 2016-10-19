@@ -61,10 +61,11 @@ Access variables with the dollar sign ($).
 
 Variables can have one of three different types: integer, float, or string.
 All types are cast to strings when passed to commands.
+*Should there be a bool type?*
 
 Integers are numeric digits.
 *Should the negative sign be an operator instead of part of the literal (like C++)?*
-*Should support be added for multiple bases (hex, oct, bin)?
+*Should support be added for multiple bases (hex, oct, bin)?*
 ```
 >>> i1 = 2
 >>> i2 = -35
