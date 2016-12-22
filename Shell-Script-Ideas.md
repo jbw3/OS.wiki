@@ -96,6 +96,21 @@ Return values are integers.
 >>> rv = cmd arg1 arg2
 ```
 
+### Keywords
+
+The following are reserved keywords:
+* break
+* continue
+* else
+* for
+* if
+* while
+
+Programs with the same name as keywords can be run by enclosing them in parenthesis.
+```
+>>> (if)
+```
+
 # Parsing
 
 ### First Pass
