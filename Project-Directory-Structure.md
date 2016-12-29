@@ -31,7 +31,19 @@ Documentation directory.
 
 ## src
 
-Source code directory.
+Source code directory. This includes the source code for the kernel, libraries, and programs.
+
+### kernel
+
+The kernel source code. This is divided into sub-directories for architecture families such as x86 and ARM.
+
+### libs
+
+Library source code. This includes the C and C++ standard libraries. Eventually, it should contain a posix library as well.
+
+### programs
+
+The source code for programs. Eventually, it will contain programs like `cd`, `ls`, and `pwd`. Currently, it only contains some test programs.
 
 
 ## tools
