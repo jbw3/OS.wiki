@@ -106,9 +106,10 @@ The following are reserved keywords:
 * if
 * while
 
-Programs with the same name as keywords can be run by enclosing them in parenthesis.
+Programs with the same name as keywords can be run by enclosing them in parenthesis:
 ```
 >>> (if)
+>>> (while arg1 arg2)
 ```
 
 # Parsing
