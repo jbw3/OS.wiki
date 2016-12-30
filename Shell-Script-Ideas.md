@@ -128,3 +128,4 @@ Split into commands. Need to handle the following:
 * Define syntax for stdin, stdout, and stderr. *Should redirecting output to multiple destinations be supported?*
 * Define syntax for piping output of one command to input of another
 * Define how to pipe stdout/stderr to variable. Options: `cmd > $var`, `var < cmd`, `cmd | var`. There should be a way to differentiate between stdout and stderr
+* Should a script be parsed and executed line-by-line or "compiled" into some type of code object before it is executed (similar to Python)?
