@@ -6,7 +6,7 @@
 
 [Bran's  Tutorial](http://www.osdever.net/bkerndev/Docs/title.htm)
 
-[James Molloy's Tutorial](http://www.jamesmolloy.co.uk/tutorial_html/) (This is currently down. There are some [known bugs](http://wiki.osdev.org/James_Molloy's_Tutorial_Known_Bugs) with this tutorial)
+[James Molloy's Tutorial](http://www.jamesmolloy.co.uk/tutorial_html/) (This site is currently down. There are some [known bugs](http://wiki.osdev.org/James_Molloy's_Tutorial_Known_Bugs) with this tutorial.)
 
 [intermezzOS](https://intermezzos.github.io) (using x86_64 and Rust)
 
@@ -21,6 +21,8 @@
 [Philip's Tutorial](http://os.phil-opp.com/multiboot-kernel.html) (using x86_64 and Rust)
 
 [Raspberry Pi Bare Metal Programming](http://www.valvers.com/open-software/raspberry-pi/step01-bare-metal-programming-in-cpt1/)
+
+[Three Easy Pieces OS](http://pages.cs.wisc.edu/~remzi/OSTEP/)
 
 [256-Color VGA Programming in C](http://www.brackeen.com/vga/index.html)
 
