@@ -44,6 +44,8 @@ http://stackoverflow.com/questions/1471226/most-tricky-useful-commands-for-gdb-d
 
 ## Specifications and Manuals
 
+[Free VGA](http://www.osdever.net/FreeVGA/home.htm)
+
 [Multiboot Specification](https://www.gnu.org/software/grub/manual/multiboot/multiboot.html#Specification)
 
 [Embedded BIOS User's Manual](ftp://ftp.embeddedarm.com/old/saved-downloads-manuals/EBIOS-UM.PDF)
