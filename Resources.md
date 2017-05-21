@@ -72,6 +72,10 @@ CLS TODO: after ACPI(CA) is working, look at `seabios/src/fw/acpi.c` for where t
 
 [QEMU](http://wiki.qemu.org/Main_Page)
 
+### Make
+
+[Auto-Dependency Generation](http://make.mad-scientist.net/papers/advanced-auto-dependency-generation/)
+
 ### Other
 
 [Binutils](https://www.gnu.org/software/binutils/)
