@@ -74,6 +74,8 @@ CLS TODO: after ACPI(CA) is working, look at `seabios/src/fw/acpi.c` for where t
 
 ### Make
 
+[GNU make manual](https://www.gnu.org/software/make/manual/make.html#Reading)
+
 [Auto-Dependency Generation](http://make.mad-scientist.net/papers/advanced-auto-dependency-generation/)
 
 ### Other
