@@ -70,6 +70,10 @@ CLS TODO: after ACPI(CA) is working, look at `seabios/src/fw/acpi.c` for where t
 
 [NASM Assembler](http://www.nasm.us)
 
+[C2011 Standard (latest draft)](http://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf)
+
+Creating your own C library: [here](http://wiki.osdev.org/C_Library) and [here](http://wiki.osdev.org/Creating_a_C_Library)
+
 ### Emulators
 
 [Bochs](http://bochs.sourceforge.net)
