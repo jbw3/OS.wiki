@@ -58,6 +58,12 @@ need, I guess...:P)
 
 CLS TODO: after ACPI(CA) is working, look at `seabios/src/fw/acpi.c` for where they actually construct the MCFG ACPI table (which gives info for PCIe)
 
+### Serial Ports
+
+[OSDev](http://wiki.osdev.org/Serial_ports)
+
+[Wikibooks](https://en.wikibooks.org/wiki/Serial_Programming/8250_UART_Programming)
+
 ## Miscellaneous
 
 [Understanding the Linux Virtual Memory Manager](https://pdos.csail.mit.edu/~sbw/links/gorman_book.pdf)
