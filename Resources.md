@@ -64,6 +64,8 @@ CLS TODO: after ACPI(CA) is working, look at `seabios/src/fw/acpi.c` for where t
 
 [Wikibooks](https://en.wikibooks.org/wiki/Serial_Programming/8250_UART_Programming)
 
+[Beyond Logic](http://retired.beyondlogic.org/serial/serial.htm)
+
 ## Miscellaneous
 
 [Understanding the Linux Virtual Memory Manager](https://pdos.csail.mit.edu/~sbw/links/gorman_book.pdf)
