@@ -70,6 +70,12 @@ CLS TODO: after ACPI(CA) is working, look at `seabios/src/fw/acpi.c` for where t
 
 [Understanding the Linux Virtual Memory Manager](https://pdos.csail.mit.edu/~sbw/links/gorman_book.pdf)
 
+### Terminal Escape Codes
+
+[Wikipedia](https://en.wikipedia.org/wiki/ANSI_escape_code)
+
+[Interesting blog](http://shallowsky.com/blog/hardware/serial-24-line-terminals.html) on finding terminal size.
+
 ## Tools
 
 ### Compilers/Assemblers
