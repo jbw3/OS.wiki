@@ -22,6 +22,8 @@
 
 [Raspberry Pi Bare Metal Programming](http://www.valvers.com/open-software/raspberry-pi/step01-bare-metal-programming-in-cpt1/)
 
+[Raspberry Pi OS](https://github.com/s-matyukevich/raspberry-pi-os)
+
 [Three Easy Pieces OS](http://pages.cs.wisc.edu/~remzi/OSTEP/)
 
 [256-Color VGA Programming in C](http://www.brackeen.com/vga/index.html)
